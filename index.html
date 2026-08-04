@@ -5,22 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CVK Motors Limited | Mechanic &amp; Vehicle Servicing, Oamaru</title>
 <meta name="description" content="CVK Motors Limited — trusted local mechanic in Oamaru. Servicing, WOF inspections, diagnostics, brakes, tyres and repairs for every make. Honest quotes, done right. Call Kamal on 022 381 5629.">
-<meta name="theme-color" content="#0f1720">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232563eb'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='42' font-weight='bold' text-anchor='middle' fill='%23ffffff'%3ECVK%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23d42128'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='42' font-weight='bold' text-anchor='middle' fill='%23ffffff'%3ECVK%3C/text%3E%3C/svg%3E">
 <meta property="og:title" content="CVK Motors Limited | Mechanic &amp; Servicing, Oamaru">
 <meta property="og:description" content="Trusted Oamaru mechanic — servicing, WOF, diagnostics, brakes, tyres and repairs. Honest quotes, done right.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1200&q=70">
+<meta property="og:image" content="shopfront.jpg">
 <style>
 :root{
   --bg:#f5f8fc; --paper:#ffffff; --paper-2:#eef3fa;
   --ink:#0e1622; --ink-2:#16202e; --ink-3:#1f2c3d;
   --text:#111827; --muted:#5a6675; --muted-d:#9db0c6;
   --line:#e4ebf3; --line-d:rgba(255,255,255,.12);
-  --accent:#2563eb; --accent-d:#1d4ed8; --accent-2:#5b8def;
+  --accent:#d42128; --accent-d:#a81a1f; --accent-2:#f0575c;
   --radius:16px; --radius-sm:12px; --maxw:1180px;
   --shadow:0 26px 60px -30px rgba(15,32,60,.5);
   --ease:cubic-bezier(.22,.61,.36,1);
@@ -43,7 +43,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 .bone{background:var(--paper-2)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:"Space Grotesk";font-weight:600;font-size:.98rem;padding:15px 26px;border-radius:12px;cursor:pointer;border:1.5px solid transparent;min-height:52px;transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s;white-space:nowrap}
 .btn svg{width:18px;height:18px;flex:none}
-.btn-primary{background:var(--accent);color:#fff;box-shadow:0 14px 30px -14px rgba(37,99,235,.7)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 14px 30px -14px rgba(212,33,40,.7)}
 .btn-primary:hover{background:var(--accent-d);transform:translateY(-2px)}
 .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.32)}
 .btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
@@ -51,12 +51,12 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 .btn-outline:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
 .btn-lg{padding:18px 32px;min-height:60px;font-size:1.05rem}
 /* intro */
-.intro{position:fixed;inset:0;z-index:200;background:var(--ink);display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s}
+.intro{position:fixed;inset:0;z-index:200;background:#fff;display:grid;place-items:center;transition:opacity .7s var(--ease),visibility .7s}
 .intro.done{opacity:0;visibility:hidden}
-.intro .mk{display:flex;align-items:center;gap:14px;opacity:0;animation:pop 1s var(--ease)}
-.intro .mk .b{width:56px;height:56px;border-radius:15px;background:var(--accent);display:grid;place-items:center;font-family:"Space Grotesk";font-weight:700;color:#fff;font-size:1.3rem}
-.intro .mk b{font-family:"Space Grotesk";color:#fff;font-size:1.6rem}
-.intro .bar{position:absolute;bottom:0;left:0;height:3px;width:0;background:var(--accent);animation:load 1.2s var(--ease) forwards}
+.intro .mk{display:flex;flex-direction:column;align-items:center;gap:22px;opacity:0;animation:pop 1s var(--ease) forwards;padding:0 30px}
+.intro .mk img{width:min(320px,74vw);height:auto}
+.intro .track{width:min(220px,60vw);height:3px;border-radius:3px;background:rgba(212,33,40,.16);overflow:hidden}
+.intro .track i{display:block;height:100%;width:0;background:var(--accent);border-radius:3px;animation:load 1.3s var(--ease) forwards}
 @keyframes load{to{width:100%}}
 @keyframes pop{0%{opacity:0;transform:translateY(12px)}100%{opacity:1;transform:none}}
 /* review widget */
@@ -66,20 +66,19 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 .rw b{color:#fff;font-family:"Inter";font-weight:600;font-size:.92rem;font-style:italic;display:block}
 .rw span{color:#cdd8e6;font-size:.8rem}
 /* nav */
-.nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:16px 22px;transition:background .35s,padding .35s,box-shadow .35s}
-.nav.scrolled{background:rgba(14,22,34,.92);backdrop-filter:blur(12px);padding:11px 22px;box-shadow:0 1px 0 var(--line-d)}
-.brand{display:flex;align-items:center;gap:11px;color:#fff}
-.brand .mk{width:40px;height:40px;border-radius:11px;background:var(--accent);display:grid;place-items:center;font-family:"Space Grotesk";font-weight:700;color:#fff;font-size:.92rem;flex:none}
-.brand b{font-family:"Space Grotesk";font-weight:700;font-size:1.1rem;line-height:1}
-.brand small{display:block;font-family:"Inter";font-weight:500;font-size:.64rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-2);margin-top:3px}
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;display:flex;align-items:center;justify-content:space-between;padding:12px 22px;background:#fff;box-shadow:0 1px 0 var(--line),0 10px 30px -22px rgba(15,32,60,.5);transition:padding .35s,box-shadow .35s}
+.nav.scrolled{padding:8px 22px;box-shadow:0 1px 0 var(--line),0 12px 30px -18px rgba(15,32,60,.4)}
+.brand{display:flex;align-items:center;gap:11px;color:var(--text)}
+.brand img{height:52px;width:auto;display:block;transition:height .35s}
+.nav.scrolled .brand img{height:44px}
 .nav-links{display:flex;align-items:center;gap:28px}
-.nav-links a{color:rgba(255,255,255,.85);font-weight:500;font-size:.94rem}
-.nav-links a:hover{color:#fff}
+.nav-links a{color:var(--ink-3);font-weight:500;font-size:.94rem}
+.nav-links a:hover{color:var(--accent)}
 .nav-cta{display:flex;align-items:center;gap:12px}
-.nav-phone{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:600;font-size:.94rem}
-.nav-phone svg{width:16px;height:16px;color:var(--accent-2)}
-.burger{display:none;width:46px;height:46px;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.06);border-radius:12px;cursor:pointer;padding:0}
-.burger span{display:block;width:20px;height:2px;background:#fff;margin:4px auto;transition:.3s}
+.nav-phone{display:inline-flex;align-items:center;gap:8px;color:var(--text);font-weight:600;font-size:.94rem}
+.nav-phone svg{width:16px;height:16px;color:var(--accent)}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;padding:0}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.3s}
 .mobile-menu{position:fixed;inset:0 0 0 auto;width:min(84vw,320px);z-index:70;background:var(--ink-2);transform:translateX(100%);transition:transform .4s var(--ease);padding:84px 26px 30px;display:flex;flex-direction:column;gap:4px;box-shadow:var(--shadow)}
 .mobile-menu.open{transform:none}
 .mobile-menu a{color:#eaf1fa;font-family:"Space Grotesk";font-size:1.2rem;padding:14px 0;border-bottom:1px solid var(--line-d)}
@@ -108,7 +107,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 .trust{background:var(--ink-2);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d)}
 .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
 .trust-item{display:flex;gap:15px;align-items:flex-start;padding:32px 26px}
-.trust-item .ic{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(37,99,235,.16);color:var(--accent-2);border:1px solid rgba(37,99,235,.32)}
+.trust-item .ic{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(212,33,40,.16);color:var(--accent-2);border:1px solid rgba(212,33,40,.32)}
 .trust-item .ic svg{width:22px;height:22px}
 .trust-item h4{color:#fff;font-family:"Space Grotesk";font-weight:600;font-size:1.02rem;margin:0 0 4px}
 .trust-item p{color:var(--muted-d);font-size:.92rem;margin:0}
@@ -136,7 +135,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 .about-copy p{color:var(--muted);margin-top:16px}.dark .about-copy p{color:var(--muted-d)}
 .checklist{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:13px}
 .checklist li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
-.checklist .tk{width:26px;height:26px;flex:none;border-radius:8px;background:rgba(37,99,235,.14);color:var(--accent);display:grid;place-items:center;border:1px solid rgba(37,99,235,.3)}
+.checklist .tk{width:26px;height:26px;flex:none;border-radius:8px;background:rgba(212,33,40,.14);color:var(--accent);display:grid;place-items:center;border:1px solid rgba(212,33,40,.3)}
 .dark .checklist .tk{color:var(--accent-2)}
 .checklist .tk svg{width:15px;height:15px}
 /* crew */
@@ -161,7 +160,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 .rev-actions{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 /* banner */
 .rev-banner{background:linear-gradient(120deg,var(--ink),var(--ink-3));text-align:center;position:relative;overflow:hidden}
-.rev-banner::before{content:"";position:absolute;top:-40%;right:-8%;width:380px;height:380px;background:radial-gradient(circle,rgba(37,99,235,.22),transparent 70%)}
+.rev-banner::before{content:"";position:absolute;top:-40%;right:-8%;width:380px;height:380px;background:radial-gradient(circle,rgba(212,33,40,.22),transparent 70%)}
 .rev-banner h2{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);position:relative}
 .rev-banner p{color:var(--muted-d);max-width:52ch;margin:14px auto 28px;position:relative}
 .rev-banner .btn{position:relative}
@@ -169,7 +168,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px}
 .contact-info .row{display:flex;gap:15px;align-items:flex-start;padding:17px 0;border-bottom:1px solid var(--line-d)}
 .contact-info .row:first-of-type{padding-top:0}
-.contact-info .ic{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(37,99,235,.16);color:var(--accent-2);border:1px solid rgba(37,99,235,.3)}
+.contact-info .ic{width:44px;height:44px;flex:none;border-radius:12px;display:grid;place-items:center;background:rgba(212,33,40,.16);color:var(--accent-2);border:1px solid rgba(212,33,40,.3)}
 .contact-info .ic svg{width:20px;height:20px}
 .contact-info .row b{display:block;color:#fff;font-family:"Space Grotesk";margin-bottom:2px}
 .contact-info .row a,.contact-info .row span{color:var(--muted-d);font-size:.98rem}
@@ -191,7 +190,10 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 /* footer */
 .footer{background:#0a1119;color:#c8d3e0;padding:64px 0 30px}
 .footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:42px;padding-bottom:40px;border-bottom:1px solid var(--line-d)}
-.footer .brand{margin-bottom:16px}
+.footer .brand{margin-bottom:16px;color:#fff;gap:12px}
+.footer .brand .fmk{width:44px;height:44px;border-radius:11px;background:var(--accent);display:grid;place-items:center;font-family:"Space Grotesk";font-weight:700;color:#fff;font-size:.9rem;flex:none}
+.footer .brand b{font-family:"Space Grotesk";font-weight:700;font-size:1.12rem;line-height:1;color:#fff}
+.footer .brand small{display:block;font-family:"Inter";font-weight:500;font-size:.64rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-2);margin-top:4px}
 .footer-about p{color:var(--muted-d);font-size:.94rem;max-width:34ch}
 .footer h5{font-family:"Space Grotesk";color:#fff;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 16px}
 .footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
@@ -223,14 +225,16 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 
 <!-- Intro -->
 <div class="intro" aria-hidden="true">
-  <div class="mk"><span class="b">CVK</span><b>CVK Motors</b></div>
-  <div class="bar"></div>
+  <div class="mk">
+    <img src="logo.png" alt="CVK Motors Limited" width="320" height="150">
+    <div class="track"><i></i></div>
+  </div>
 </div>
 
 <!-- Nav -->
 <header class="nav" id="nav">
   <a class="brand" href="index.html" aria-label="CVK Motors Limited home">
-    <span class="mk">CVK</span><span><b>CVK Motors</b><small>Mechanic · Oamaru</small></span>
+    <img src="logo.png" alt="CVK Motors Limited" width="180" height="76">
   </a>
   <nav class="nav-links" aria-label="Primary">
     <a href="#services">Services</a><a href="#about">About</a><a href="#crew">Our Team</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
@@ -253,9 +257,8 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 <!-- Hero -->
 <section class="hero" id="top">
   <div class="hero-slides">
-    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=1900&q=72')"></div>
-    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=1900&q=72')"></div>
-    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?w=1900&q=72')"></div>
+    <div class="hero-slide" style="background-image:url('shopfront.jpg')"></div>
+    <div class="hero-slide" style="background-image:url('team.jpg')"></div>
   </div>
   <div class="wrap hero-in">
     <span class="eyebrow">Oamaru · Vehicle Servicing &amp; Repairs</span>
@@ -332,7 +335,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
 <section class="section dark" id="about">
   <div class="wrap"><div class="about-grid">
     <div class="about-media reveal">
-      <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=900&q=72" alt="The CVK Motors workshop tools and bay in Oamaru" loading="lazy">
+      <img src="team.jpg" alt="The CVK Motors team at their Oamaru workshop" loading="lazy">
       <div class="about-tag"><b>Oamaru</b><span>Your local workshop</span></div>
     </div>
     <div class="about-copy reveal">
@@ -470,7 +473,7 @@ h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;lin
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-about">
-        <a class="brand" href="index.html"><span class="mk">CVK</span><span><b>CVK Motors</b><small>Mechanic · Oamaru</small></span></a>
+        <a class="brand" href="index.html"><span class="fmk">CVK</span><span><b>CVK Motors</b><small>Mechanic · Oamaru</small></span></a>
         <p>Oamaru's local mechanic — servicing, WOFs, diagnostics, brakes, tyres and repairs for every make. Honest quotes, done right.</p>
       </div>
       <div>
